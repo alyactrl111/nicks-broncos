@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Nick's Broncos</title>
+<meta name="claude:search" content="A phone app made for Nick to follow the Denver Broncos. Shows a countdown to the next game, the chance of winning, playoff odds, AFC West standings, the full season schedule with scores, team and player stats, injuries and inactive players, and steps to add it to an iPhone. Orange and navy with a snowy mountain picture. An NFL team tracker.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Broncos">
+<meta name="theme-color" content="#fb4f14">
+<meta property="og:title" content="Nick's Broncos">
+<meta property="og:description" content="Schedule, stats, injuries and odds">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@700;800&family=Saira:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--o:#fb4f14;--n:#0a2343;--bg:#fff;--ink:#0a2343;--soft:#4b5d75;--line:#d9e0e8;--track:#cbd5e1;--nx:#ffe9e0}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#071a33;--ink:#f3f6fa;--soft:#b4c3d6;--line:#24405f;--track:#34516f;--nx:#123055}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#071a33;--ink:#f3f6fa;--soft:#b4c3d6;--line:#24405f;--track:#34516f;--nx:#123055}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Saira,system-ui,sans-serif;overflow-x:clip;padding-bottom:76px}
+h1,h2,.big{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,10vw,52px)}h2{font-size:28px;margin-bottom:12px}
+p{margin:0}small,.s{font-size:14px;color:var(--soft)}
+.w{max-width:680px;margin:auto;padding:0 18px}
+section{padding:28px 0}section+section{border-top:1px solid var(--line)}
+#hero{background:var(--o);color:#0a1b33;position:relative;overflow:hidden}
+#hero .w{padding-top:26px;padding-bottom:170px;position:relative;z-index:1}
+#hero p{font-weight:600}#hero svg{position:absolute;bottom:0;left:0;width:100%;height:180px;display:block}
+#cd{display:flex;gap:22px;margin-top:16px}#cd b{display:block;font:800 44px/1 "Saira Condensed","Arial Narrow",sans-serif;font-variant-numeric:tabular-nums}#cd span{font-size:14px;font-weight:600}
+#cd.msg{font-size:20px;font-weight:700}
+.odds{display:flex;justify-content:space-between;align-items:end;gap:12px}.odds .big{font-size:68px}.odds div:last-child{text-align:right}.odds div:last-child .big{font-size:40px;color:var(--soft)}
+.split,.bar{display:block;height:14px;background:var(--track);border-radius:7px;overflow:hidden;margin:10px 0}.split i,.bar i{display:block;height:100%;background:var(--o)}
+.bar{height:8px;margin:4px 0 0}
+.row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}.row:last-child{border:0}
+.row>b{font-size:20px;white-space:nowrap;font-variant-numeric:tabular-nums}.meter{padding:9px 0}.meter .row{padding:0;border:0}
+.why{text-align:right;flex:0 1 50%}.us{font-weight:700}
+.g{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:12px;align-items:center;padding:11px 0;border-bottom:1px solid var(--line)}.g:last-child{border:0}
+.g .r{width:38px;height:38px;border-radius:8px;display:grid;place-items:center;font-weight:700;border:2px solid var(--track)}.g .W{background:var(--o);border-color:var(--o);color:#0a1b33}.g .L{color:var(--soft)}
+.g .sc{text-align:right;font-weight:700;font-size:18px;font-variant-numeric:tabular-nums}.g .sc small{display:block;font-weight:400}
+.next{background:var(--nx);margin:0 -10px;padding-inline:10px;border-radius:10px}
+.k{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}.k .big{font-size:46px}
+.pl{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.pl:last-child{border:0}.pl .big{flex:none;font-size:36px;text-align:right}.pl .big small{display:block;font:400 14px Saira,sans-serif}
+nav{position:fixed;z-index:5;bottom:0;left:0;right:0;background:var(--n);display:flex;justify-content:center;padding:6px}
+nav a{flex:1;max-width:220px;min-height:52px;display:grid;place-items:center;color:#fff;text-decoration:none;font-weight:700;border-radius:10px}nav a[aria-current]{background:var(--o);color:#0a1b33}
+summary{cursor:pointer;min-height:52px;display:grid;place-items:center;background:var(--o);color:#0a1b33;border-radius:10px;font-weight:700;list-style:none}summary::-webkit-details-marker{display:none}ol{font-size:18px;padding-left:26px}li{padding:6px 0}a:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:-4px}
+main>div[hidden]{display:none}.top{background:var(--o);color:#0a1b33;padding:26px 0}.top p{font-weight:600}
+footer{padding:22px 0;border-top:1px solid var(--line)}footer a{color:inherit}
+nav{padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+@media(display-mode:standalone){section:has(>details){display:none}}
+</style></head><body>
+<main>
+<div id="today">
+ <div id="hero"><div class="w"><p id="hi"></p><h1 id="vs"></h1><p id="when"></p><div id="cd"></div></div>
+ <svg viewBox="0 0 800 180" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+ <path d="M0 110 90 62 150 88 250 20 330 78 410 40 520 96 620 34 700 80 800 48V180H0Z" fill="#c93a0a"/>
+ <path d="M0 140 110 92 180 122 300 52 390 116 470 84 560 128 660 74 800 130V180H0Z" fill="#0a2343"/>
+ <path d="M300 52 258 77 282 82 296 74 312 90 326 80 346 85ZM660 74 622 93 646 99 660 92 680 104 706 92ZM110 92 78 106 104 109 118 104 142 106ZM470 84 440 96 466 101 480 96 506 102Z" fill="#fff"/>
+ <path d="M0 160C160 128 280 168 430 150S690 138 800 156V180H0Z" fill="var(--bg)"/>
+ <g fill="none" stroke="#ffc629" stroke-width="5" stroke-linecap="round"><path d="M400 162V128M366 128H434M366 128V72M434 128V72"/></g></svg></div>
+ <div class="w"><section><h2>Chance of winning</h2><div id="odds"></div></section>
+ <section><h2>Playoff chances</h2><div id="po"></div></section>
+ <section><h2>AFC West</h2><div id="st"></div></section>
+ <section><details><summary>Put this on your iPhone screen</summary><ol><li>Open this page in Safari.</li><li>Tap the three dots at the bottom, then Share. On some iPhones, just tap the square with the arrow.</li><li>Scroll down and tap Add to Home Screen.</li><li>Tap Add. Done!</li></ol></details></section></div>
+</div>
+<div id="schedule" hidden><div class="top"><div class="w"><h1 id="rec"></h1><p id="recs"></p></div></div><div class="w"><section><h2>Coming up</h2><div id="soon"></div></section><section><h2>Results</h2><div id="games"></div></section></div></div>
+<div id="stats" hidden><div class="top"><div class="w"><h1>Season stats</h1><p id="thru"></p></div></div>
+ <div class="w"><section><h2>Team</h2><div class="k" id="team"></div></section><section><h2>Offense leaders</h2><div id="off"></div></section><section><h2>Defense and kicking</h2><div id="def"></div></section></div></div>
+<div id="injuries" hidden><div class="top"><div class="w"><h1>Who's out</h1><p id="iw"></p></div></div>
+ <div class="w"><section><h2 id="oh"></h2><div id="io"></div></section><section id="ms"><h2>Hurt or sick, but able to play</h2><div id="im"></div></section><section id="ts"><h2 id="th"></h2><div id="it"></div></section><section><h2>Out long term</h2><div id="il"></div></section></div></div>
+</main>
+<footer><div class="w s"><p id="upd"></p><p>Sources: <span id="src"></span>. Game times are in your phone's time zone. An unofficial fan app, made just for Nick.</p></div></footer>
+<nav aria-label="Pages"><a href="#today">Today</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#injuries">Injuries</a></nav>
+<script type="application/json" id="data">
+{"updated":"2026-12-25T20:40:00Z","through":"Through Week 15",
+"games":[
+{"w":1,"d":"2026-09-14","o":"Chiefs","h":0,"s":[10,31]},{"w":2,"d":"2026-09-20","o":"Jaguars","h":1,"s":[20,13]},{"w":3,"d":"2026-09-27","o":"Rams","h":1,"s":[30,26]},{"w":4,"d":"2026-10-04","o":"49ers","h":0,"s":[14,24]},{"w":5,"d":"2026-10-11","o":"Chargers","h":0,"s":[23,17]},{"w":6,"d":"2026-10-15","o":"Seahawks","h":1,"s":[17,14],"ot":1},{"w":7,"d":"2026-10-25","o":"Cardinals","h":0,"s":[30,16]},{"w":8,"d":"2026-11-01","o":"Chiefs","h":1,"s":[28,24]},{"w":9,"d":"2026-11-08","o":"Panthers","h":0,"s":[26,21]},{"w":10,"bye":1},{"w":11,"d":"2026-11-22","o":"Raiders","h":1,"s":[38,24]},{"w":12,"d":"2026-11-27","o":"Steelers","h":0,"s":[5,27]},{"w":13,"d":"2026-12-06","o":"Dolphins","h":1,"s":[41,10]},{"w":14,"d":"2026-12-13","o":"Jets","h":0,"s":[24,22]},{"w":15,"d":"2026-12-20","o":"Raiders","h":0,"s":[31,30]},
+{"w":16,"d":"2026-12-25","t":"2026-12-25T21:30:00Z","tv":"Netflix","o":"Bills","h":1,"p":46.5,"line":{"us":150,"them":-173,"note":"Bills favored by 3"}},
+{"w":17,"d":"2027-01-03","t":"2027-01-04T01:20:00Z","tv":"NBC","o":"Patriots","h":0,"p":56.1},
+{"w":18,"d":"2027-01-10","o":"Chargers","h":1,"p":81.7}],
+"playoffs":[["Make the playoffs",99.5,"Over 99%"],["Win the AFC West",94,"94%"],["Get the AFC's No. 1 seed",24,"24%"],["Reach the Super Bowl",17,"17%"],["Win the Super Bowl",8,"8%"]],
+"playoffsNote":"A to Z Sports model, results through Week 15",
+"west":[["Broncos","11-3"],["Chiefs","9-5"],["Raiders","5-9"],["Chargers","2-12"]],
+"team":[["24.1","Points scored a game","12th in the NFL"],["21.4","Points allowed a game","11th in the NFL"],["4,202","Yards gained","27th in the NFL"],["42","Sacks","Only 19 allowed"]],
+"offense":[["Bo Nix","Passing","3,022","yards","19 touchdowns, 10 interceptions"],["Jonah Coleman","Rushing","505","yards","9 touchdowns, 4.0 a carry"],["Jaylen Waddle","Receiving","566","yards","50 catches, 3 touchdowns"],["Pat Bryant","Receiving","541","yards","39 catches, 6 touchdowns"]],
+"defense":[["Nik Bonitto","Pass rush","8","sacks","2 forced fumbles"],["Zach Allen","Pass rush","6.5","sacks","2 forced fumbles"],["Alex Singleton","Tackling","155","tackles","4 sacks and a safety"],["Talanoa Hufanga","Coverage","2","interceptions","1 returned for a touchdown"],["Wil Lutz","Kicking","24/28","field goals","4 of 6 from 50+ yards"]],
+"injuries":{"game":"Bills","asOf":"Week 16, Friday, December 25",
+"out":[["Jonathon Cooper","Linebacker","Ankle injury"],["Alex Singleton","Linebacker","Ankle injury"],["Tyler Onyedim","Defensive line","Was sick this week"],["Taylor Rapp","Safety",""],["Kage Casey","Offensive line",""],["Dallen Bentley","Tight end",""],["Sam Ehlinger","Quarterback","Emergency backup only"]],
+"maybe":[["Mike McGlinchey","Offensive line","Ankle injury"],["Malcolm Roach","Defensive line","Sick this week"]],
+"maybeNote":"They were listed as questionable, but are not on the inactive list.",
+"them":[["Skyler Bell","Receiver",""],["Jalon Kilgore","Safety",""],["Mike Danna","Linebacker",""],["Jude Bowry","Offensive line",""],["Keleki Latu","Tight end","Thumb injury"],["Landon Jackson","Defensive line","Concussion"]],
+"long":[["Frank Crum","Offensive line","Could return this season"],["Jonah Elliss","Linebacker",""],["Levelle Bailey","Linebacker",""],["Sai'vion Jones","Defensive line",""],["Matt Henningsen","Defensive line",""],["Michael Deiter","Center",""],["Caleb Lohner","Tight end",""],["Nick Gargiulo","Offensive line","Not cleared to play yet"]]},
+"sources":[["Broncos stats","https://www.denverbroncos.com/team/stats/2026/REG"],["Pro Football Reference","https://www.pro-football-reference.com/teams/den/2026.htm"],["CBS Sports","https://www.cbssports.com/nfl/teams/DEN/denver-broncos/schedule/"],["Pro Football Network","https://www.profootballnetwork.com/broncos-playoff-picture-week-15-2026/"],["A to Z Sports","https://atozsports.com/nfl-playoff-predictor/afc-west/"],["Yahoo Sports","https://sports.yahoo.com/nfl/articles/broncos-vs-bills-gameday-inactives-201551834.html"],["Broncos roster","https://www.denverbroncos.com/team/players-roster/"],["The Sports Wire","https://thesportswire.net/nfl/injuries/week-16/"],["Buffalo Bills","https://www.buffalobills.com/news/buffalo-bills-inactives-vs-broncos-week-16"]]}
+</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
+const H=3600e3,day=d=>{const[y,m,n]=d.split('-');return new Date(y,m-1,n)};
+const f=(d,o)=>d.toLocaleString([],o),dt=d=>f(d,{weekday:'short',month:'short',day:'numeric'}),tm=d=>f(d,{hour:'numeric',minute:'2-digit'});
+const next=D.games.find(g=>!g.bye&&!g.s),done=D.games.filter(g=>g.s);
+const at=g=>g.t?new Date(g.t):null,when=g=>g.t?`${dt(at(g))}, ${tm(at(g))}`:`${dt(day(g.d))}, time to be announced`;
+const imp=n=>n<0?-n/(100-n):100/(n+100);
+const tick=()=>{const n=new Date();
+ $('hi').textContent=n<new Date(2027,0,1)?'Merry Christmas, Nick':'Hey Nick, next up';
+ if(!next)return;const c=$('cd'),t=at(next);if(!t){c.innerHTML='';return}
+ const l=t-n;c.className=l>0?'':'msg';
+ if(l<=0){c.textContent=l>-4*H?`Game time! Watch on ${next.tv}`:'Game over. Score coming in the next update.';return}
+ const m=Math.floor(l/6e4);c.innerHTML=[[Math.floor(m/1440),'days'],[Math.floor(m/60)%24,'hours'],[m%60,'minutes']].map(([v,u])=>`<div><b>${v}</b><span>${v==1?u.slice(0,-1):u}</span></div>`).join('')};
+if(next){$('vs').textContent=(next.h?'Broncos vs. ':'Broncos at ')+next.o;$('when').textContent=when(next)+(next.tv?' on '+next.tv:'');
+ const L=next.line,a=L&&imp(L.us),b=L&&imp(L.them),p=Math.round(L?100*a/(a+b):next.p),sg=n=>(n>0?'+':'')+n;
+ $('odds').innerHTML=p?`<div class="odds"><div><div class="big">${p}%</div>Broncos</div><div><div class="big">${100-p}%</div>${next.o}</div></div><div class="split"><i style="width:${p}%"></i></div><p class="s">${L?`Worked out from betting odds: Broncos ${sg(L.us)}, ${next.o} ${sg(L.them)}. ${L.note}.${next.p?` Pro Football Network's computer model gives Denver ${next.p}%.`:''}`:"From Pro Football Network's computer model."}</p>`:'<p>Odds for this game are not out yet.</p>';
+}else{$('vs').textContent='Broncos';$('odds').innerHTML='<p>No game on the schedule right now.</p>'}
+tick();setInterval(tick,15e3);
+$('po').innerHTML=D.playoffs.map(([n,v,t])=>`<div class="meter"><div class="row"><span>${n}</span><b>${t}</b></div><span class="bar"><i style="width:${v}%"></i></span></div>`).join('')+`<p class="s">${D.playoffsNote}</p>`;
+$('st').innerHTML=D.west.map(([n,r],i)=>`<div class="row ${n=='Broncos'?'us':''}"><span>${i+1}. ${n}</span><b>${r}</b></div>`).join('');
+const W=done.filter(g=>g.s[0]>g.s[1]).length,Ls=done.filter(g=>g.s[0]<g.s[1]).length,T=done.length-W-Ls;
+$('rec').textContent=`${W} wins, ${Ls} losses`+(T?`, ${T} tied`:'');
+const hm=done.filter(g=>g.h);$('recs').textContent=`${hm.filter(g=>g.s[0]>g.s[1]).length} of ${hm.length} won at home`;
+const pct=g=>{const L=g.line;if(!L)return g.p&&Math.round(g.p);const a=imp(L.us);return Math.round(100*a/(a+imp(L.them)))};
+const row=g=>{
+ const r=g.s?(g.s[0]>g.s[1]?'W':g.s[0]<g.s[1]?'L':'T'):'';
+ return`<div class="g ${g==next?'next':''}"><span class="r ${r}">${r||g.w}</span><span><b>${g.h?'vs.':'at'} ${g.o}</b><br><span class="s">${g.s?dt(day(g.d)):when(g)}${!g.s&&g.tv?', '+g.tv:''}</span></span><span class="sc">${g.s?g.s.join('–')+(g.ot?' OT':''):pct(g)?pct(g)+'%':''}<small>${g.s||!pct(g)?'Week '+(g.w):'to win'}</small></span></div>`};
+$('soon').innerHTML=D.games.filter(g=>!g.s&&!g.bye).map(row).join('')||'<p>No games on the schedule right now.</p>';
+$('games').innerHTML=[...done].reverse().map(row).join('')+'<p class="s" style="padding-top:12px">The Broncos score is always first.</p>';
+$('thru').textContent=D.through;
+$('team').innerHTML=D.team.map(([v,l,n])=>`<div><div class="big">${v}</div><b>${l}</b><br><span class="s">${n}</span></div>`).join('');
+const pl=a=>a.map(([n,r,v,u,x])=>`<div class="pl"><div><b>${n}</b><br><span class="s">${r}. ${x}</span></div><div class="big">${v}<small>${u}</small></div></div>`).join('');
+$('off').innerHTML=pl(D.offense);$('def').innerHTML=pl(D.defense);
+$('upd').textContent='Last updated '+f(new Date(D.updated),{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+'. Scores are not live.';
+$('src').innerHTML=D.sources.map(([n,u])=>`<a href="${u}">${n}</a>`).join(', ');
+const J=D.injuries,ls=a=>a.map(([n,q,x])=>`<div class="row"><span><b>${n}</b><br><span class="s">${q}</span></span><span class="why">${x}</span></div>`).join('')||'<p>Nobody right now.</p>';
+$('iw').textContent=J.asOf;$('oh').textContent='Broncos not playing vs. '+J.game;$('th').textContent=J.game+' not playing';
+$('io').innerHTML=ls(J.out)+'<p class="s">If no reason is shown, we could not find one.</p>';$('im').innerHTML=ls(J.maybe)+(J.maybe.length?`<p class="s">${J.maybeNote}</p>`:'');$('it').innerHTML=ls(J.them);$('il').innerHTML=ls(J.long);
+$('ms').hidden=!J.maybe.length;$('ts').hidden=!J.them.length;
+const V=['today','schedule','stats','injuries'],go=()=>{const h=V.includes(location.hash.slice(1))?location.hash.slice(1):'today';V.forEach(v=>$(v).hidden=v!=h);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)};
+addEventListener('hashchange',go);go();
+}</script><script>{const t=Date.now();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-t>15*6e4)location.reload()})}</script></body></html>
