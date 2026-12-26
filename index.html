@@ -68,30 +68,40 @@ nav{padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}body{padding-bott
 <div id="stats" hidden><div class="top"><div class="w"><h1>Season stats</h1><p id="thru"></p></div></div>
  <div class="w"><section><h2>Team</h2><div class="k" id="team"></div></section><section><h2>Offense leaders</h2><div id="off"></div></section><section><h2>Defense and kicking</h2><div id="def"></div></section></div></div>
 <div id="injuries" hidden><div class="top"><div class="w"><h1>Who's out</h1><p id="iw"></p></div></div>
- <div class="w"><section><h2 id="oh"></h2><div id="io"></div></section><section id="ms"><h2>Hurt or sick, but able to play</h2><div id="im"></div></section><section id="ts"><h2 id="th"></h2><div id="it"></div></section><section><h2>Out long term</h2><div id="il"></div></section></div></div>
+ <div class="w"><section><h2 id="oh"></h2><div id="io"></div></section><section id="ms"><h2 id="mh"></h2><div id="im"></div></section><section id="ts"><h2 id="th"></h2><div id="it"></div></section><section><h2>Out long term</h2><div id="il"></div></section></div></div>
 </main>
 <footer><div class="w s"><p id="upd"></p><p>Sources: <span id="src"></span>. Game times are in your phone's time zone. An unofficial fan app, made just for Nick.</p></div></footer>
 <nav aria-label="Pages"><a href="#today">Today</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#injuries">Injuries</a></nav>
 <script type="application/json" id="data">
-{"updated":"2026-12-25T20:40:00Z","through":"Through Week 15",
-"games":[
-{"w":1,"d":"2026-09-14","o":"Chiefs","h":0,"s":[10,31]},{"w":2,"d":"2026-09-20","o":"Jaguars","h":1,"s":[20,13]},{"w":3,"d":"2026-09-27","o":"Rams","h":1,"s":[30,26]},{"w":4,"d":"2026-10-04","o":"49ers","h":0,"s":[14,24]},{"w":5,"d":"2026-10-11","o":"Chargers","h":0,"s":[23,17]},{"w":6,"d":"2026-10-15","o":"Seahawks","h":1,"s":[17,14],"ot":1},{"w":7,"d":"2026-10-25","o":"Cardinals","h":0,"s":[30,16]},{"w":8,"d":"2026-11-01","o":"Chiefs","h":1,"s":[28,24]},{"w":9,"d":"2026-11-08","o":"Panthers","h":0,"s":[26,21]},{"w":10,"bye":1},{"w":11,"d":"2026-11-22","o":"Raiders","h":1,"s":[38,24]},{"w":12,"d":"2026-11-27","o":"Steelers","h":0,"s":[5,27]},{"w":13,"d":"2026-12-06","o":"Dolphins","h":1,"s":[41,10]},{"w":14,"d":"2026-12-13","o":"Jets","h":0,"s":[24,22]},{"w":15,"d":"2026-12-20","o":"Raiders","h":0,"s":[31,30]},
-{"w":16,"d":"2026-12-25","t":"2026-12-25T21:30:00Z","tv":"Netflix","o":"Bills","h":1,"p":46.5,"line":{"us":150,"them":-173,"note":"Bills favored by 3"}},
-{"w":17,"d":"2027-01-03","t":"2027-01-04T01:20:00Z","tv":"NBC","o":"Patriots","h":0,"p":56.1},
-{"w":18,"d":"2027-01-10","o":"Chargers","h":1,"p":81.7}],
-"playoffs":[["Make the playoffs",99.5,"Over 99%"],["Win the AFC West",94,"94%"],["Get the AFC's No. 1 seed",24,"24%"],["Reach the Super Bowl",17,"17%"],["Win the Super Bowl",8,"8%"]],
-"playoffsNote":"A to Z Sports model, results through Week 15",
-"west":[["Broncos","11-3"],["Chiefs","9-5"],["Raiders","5-9"],["Chargers","2-12"]],
-"team":[["24.1","Points scored a game","12th in the NFL"],["21.4","Points allowed a game","11th in the NFL"],["4,202","Yards gained","27th in the NFL"],["42","Sacks","Only 19 allowed"]],
-"offense":[["Bo Nix","Passing","3,022","yards","19 touchdowns, 10 interceptions"],["Jonah Coleman","Rushing","505","yards","9 touchdowns, 4.0 a carry"],["Jaylen Waddle","Receiving","566","yards","50 catches, 3 touchdowns"],["Pat Bryant","Receiving","541","yards","39 catches, 6 touchdowns"]],
-"defense":[["Nik Bonitto","Pass rush","8","sacks","2 forced fumbles"],["Zach Allen","Pass rush","6.5","sacks","2 forced fumbles"],["Alex Singleton","Tackling","155","tackles","4 sacks and a safety"],["Talanoa Hufanga","Coverage","2","interceptions","1 returned for a touchdown"],["Wil Lutz","Kicking","24/28","field goals","4 of 6 from 50+ yards"]],
-"injuries":{"game":"Bills","asOf":"Week 16, Friday, December 25",
-"out":[["Jonathon Cooper","Linebacker","Ankle injury"],["Alex Singleton","Linebacker","Ankle injury"],["Tyler Onyedim","Defensive line","Was sick this week"],["Taylor Rapp","Safety",""],["Kage Casey","Offensive line",""],["Dallen Bentley","Tight end",""],["Sam Ehlinger","Quarterback","Emergency backup only"]],
-"maybe":[["Mike McGlinchey","Offensive line","Ankle injury"],["Malcolm Roach","Defensive line","Sick this week"]],
-"maybeNote":"They were listed as questionable, but are not on the inactive list.",
-"them":[["Skyler Bell","Receiver",""],["Jalon Kilgore","Safety",""],["Mike Danna","Linebacker",""],["Jude Bowry","Offensive line",""],["Keleki Latu","Tight end","Thumb injury"],["Landon Jackson","Defensive line","Concussion"]],
-"long":[["Frank Crum","Offensive line","Could return this season"],["Jonah Elliss","Linebacker",""],["Levelle Bailey","Linebacker",""],["Sai'vion Jones","Defensive line",""],["Matt Henningsen","Defensive line",""],["Michael Deiter","Center",""],["Caleb Lohner","Tight end",""],["Nick Gargiulo","Offensive line","Not cleared to play yet"]]},
-"sources":[["Broncos stats","https://www.denverbroncos.com/team/stats/2026/REG"],["Pro Football Reference","https://www.pro-football-reference.com/teams/den/2026.htm"],["CBS Sports","https://www.cbssports.com/nfl/teams/DEN/denver-broncos/schedule/"],["Pro Football Network","https://www.profootballnetwork.com/broncos-playoff-picture-week-15-2026/"],["A to Z Sports","https://atozsports.com/nfl-playoff-predictor/afc-west/"],["Yahoo Sports","https://sports.yahoo.com/nfl/articles/broncos-vs-bills-gameday-inactives-201551834.html"],["Broncos roster","https://www.denverbroncos.com/team/players-roster/"],["The Sports Wire","https://thesportswire.net/nfl/injuries/week-16/"],["Buffalo Bills","https://www.buffalobills.com/news/buffalo-bills-inactives-vs-broncos-week-16"]]}
+{"updated": "2026-12-26T01:50:00Z", "through": "Through Week 15. Bills game stats come in the next update.", "games": [{"w": 1, "d": "2026-09-14", "o": "Chiefs", "h": 0, "s": [10, 31]},
+{"w": 2, "d": "2026-09-20", "o": "Jaguars", "h": 1, "s": [20, 13]},
+{"w": 3, "d": "2026-09-27", "o": "Rams", "h": 1, "s": [30, 26]},
+{"w": 4, "d": "2026-10-04", "o": "49ers", "h": 0, "s": [14, 24]},
+{"w": 5, "d": "2026-10-11", "o": "Chargers", "h": 0, "s": [23, 17]},
+{"w": 6, "d": "2026-10-15", "o": "Seahawks", "h": 1, "s": [17, 14],
+"ot": 1},
+{"w": 7, "d": "2026-10-25", "o": "Cardinals", "h": 0, "s": [30, 16]},
+{"w": 8, "d": "2026-11-01", "o": "Chiefs", "h": 1, "s": [28, 24]},
+{"w": 9, "d": "2026-11-08", "o": "Panthers", "h": 0, "s": [26, 21]},
+{"w": 10, "bye": 1},
+{"w": 11, "d": "2026-11-22", "o": "Raiders", "h": 1, "s": [38, 24]},
+{"w": 12, "d": "2026-11-27", "o": "Steelers", "h": 0, "s": [5, 27]},
+{"w": 13, "d": "2026-12-06", "o": "Dolphins", "h": 1, "s": [41, 10]},
+{"w": 14, "d": "2026-12-13", "o": "Jets", "h": 0, "s": [24, 22]},
+{"w": 15, "d": "2026-12-20", "o": "Raiders", "h": 0, "s": [31, 30]},
+{"w": 16, "d": "2026-12-25", "o": "Bills", "h": 1, "s": [20, 24]},
+{"w": 17, "d": "2027-01-03", "t": "2027-01-04T01:20:00Z", "tv": "NBC", "o": "Patriots", "h": 0, "p": 56.3},
+{"w": 18, "d": "2027-01-10", "o": "Chargers", "h": 1, "p": 85.0}],
+"playoffs": [["Make the playoffs", 99.9, "Over 99%"], ["Win the AFC West", 93.6, "94%"], ["Get the AFC's No. 1 seed", 0, "Out of reach"], ["Win the Super Bowl", 6.6, "7%"]],
+"playoffsNote": "Pro Football Network model, after the Bills game", "west": [["Broncos", "11-4"], ["Chiefs", "9-5"], ["Raiders", "5-9"], ["Chargers", "2-12"]],
+"team": [["24.1", "Points scored a game", "12th in the NFL"], ["21.4", "Points allowed a game", "11th in the NFL"], ["4,202", "Yards gained", "27th in the NFL"], ["42", "Sacks", "Only 19 allowed"]],
+"offense": [["Bo Nix", "Passing", "3,022", "yards", "19 touchdowns, 10 interceptions"], ["Jonah Coleman", "Rushing", "505", "yards", "9 touchdowns, 4.0 a carry"], ["Jaylen Waddle", "Receiving", "566", "yards", "50 catches, 3 touchdowns"], ["Pat Bryant", "Receiving", "541", "yards", "39 catches, 6 touchdowns"]],
+"defense": [["Nik Bonitto", "Pass rush", "8", "sacks", "2 forced fumbles"], ["Zach Allen", "Pass rush", "6.5", "sacks", "2 forced fumbles"], ["Alex Singleton", "Tackling", "155", "tackles", "4 sacks and a safety"], ["Talanoa Hufanga", "Coverage", "2", "interceptions", "1 returned for a touchdown"], ["Wil Lutz", "Kicking", "24/28", "field goals", "4 of 6 from 50+ yards"]],
+"injuries": {"game": "Patriots", "asOf": "Week 17, Sunday, January 3", "out": [],
+"maybe": [["Alex Singleton", "Linebacker", "Ankle surgery, missed the Bills game"], ["Jonathon Cooper", "Linebacker", "Ankle injury, missed the Bills game"], ["Riley Moss", "Cornerback", "Left the Bills game with a migraine"]],
+"maybeNote": "As of the Bills game. The next injury report is not out yet.", "them": [],
+"long": [["Frank Crum", "Offensive line", "Could return this season"], ["Jonah Elliss", "Linebacker", ""], ["Levelle Bailey", "Linebacker", ""], ["Sai'vion Jones", "Defensive line", ""], ["Matt Henningsen", "Defensive line", ""], ["Michael Deiter", "Center", ""], ["Caleb Lohner", "Tight end", ""], ["Nick Gargiulo", "Offensive line", "Not cleared to play yet"]],
+"outEmpty": "Not announced yet. The list comes out shortly before kickoff.", "maybeTitle": "Hurt or sick lately"}, "sources": [["Broncos stats", "https://www.denverbroncos.com/team/stats/2026/REG"], ["Pro Football Reference", "https://www.pro-football-reference.com/teams/den/2026.htm"], ["CBS Sports", "https://www.cbssports.com/nfl/teams/DEN/denver-broncos/schedule/"], ["Broncos roster", "https://www.denverbroncos.com/team/players-roster/"], ["The Sports Wire", "https://thesportswire.net/nfl/injuries/week-16/"], ["Pro Football Network", "https://www.profootballnetwork.com/broncos-playoff-scenarios-denver-eliminated-from-race-for-afcs-no-1-seed/"], ["ESPN", "https://www.espn.com/nfl/recap/_/gameId/401873142"]]}
 </script>
 <script>{
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
@@ -130,7 +140,7 @@ $('upd').textContent='Last updated '+f(new Date(D.updated),{weekday:'long',month
 $('src').innerHTML=D.sources.map(([n,u])=>`<a href="${u}">${n}</a>`).join(', ');
 const J=D.injuries,ls=a=>a.map(([n,q,x])=>`<div class="row"><span><b>${n}</b><br><span class="s">${q}</span></span><span class="why">${x}</span></div>`).join('')||'<p>Nobody right now.</p>';
 $('iw').textContent=J.asOf;$('oh').textContent='Broncos not playing vs. '+J.game;$('th').textContent=J.game+' not playing';
-$('io').innerHTML=ls(J.out)+'<p class="s">If no reason is shown, we could not find one.</p>';$('im').innerHTML=ls(J.maybe)+(J.maybe.length?`<p class="s">${J.maybeNote}</p>`:'');$('it').innerHTML=ls(J.them);$('il').innerHTML=ls(J.long);
+$('mh').textContent=J.maybeTitle||'Hurt or sick, but able to play';$('io').innerHTML=J.out.length?ls(J.out)+'<p class="s">If no reason is shown, we could not find one.</p>':`<p>${J.outEmpty||'Nobody right now.'}</p>`;$('im').innerHTML=ls(J.maybe)+(J.maybe.length?`<p class="s">${J.maybeNote}</p>`:'');$('it').innerHTML=ls(J.them);$('il').innerHTML=ls(J.long);
 $('ms').hidden=!J.maybe.length;$('ts').hidden=!J.them.length;
 const V=['today','schedule','stats','injuries'],go=()=>{const h=V.includes(location.hash.slice(1))?location.hash.slice(1):'today';V.forEach(v=>$(v).hidden=v!=h);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)};
 addEventListener('hashchange',go);go();
