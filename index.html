@@ -61,19 +61,19 @@ nav{padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}body{padding-bott
  <g fill="none" stroke="#ffc629" stroke-width="5" stroke-linecap="round"><path d="M400 162V128M366 128H434M366 128V72M434 128V72"/></g></svg></div>
  <div class="w"><section><h2>Chance of winning</h2><div id="odds"></div></section>
  <section><h2>Playoff chances</h2><div id="po"></div></section>
- <section><h2>AFC West</h2><div id="st"></div></section>
+ <section><h2>AFC West</h2><div id="st"></div><p class="s" style="padding-top:12px">Denver clinches the AFC West if the Chargers beat the Chiefs on Saturday. If they tie, Denver needs a win in New England to clinch this week.</p></section>
  <section><details><summary>Put this on your iPhone screen</summary><ol><li>Open this page in Safari.</li><li>Tap the three dots at the bottom, then Share. On some iPhones, just tap the square with the arrow.</li><li>Scroll down and tap Add to Home Screen.</li><li>Tap Add. Done!</li></ol></details></section></div>
 </div>
-<div id="schedule" hidden><div class="top"><div class="w"><h1 id="rec"></h1><p id="recs"></p></div></div><div class="w"><section><h2>Coming up</h2><div id="soon"></div></section><section><h2>Results</h2><div id="games"></div></section></div></div>
+<div id="schedule" hidden><div class="top"><div class="w"><h1 id="rec"></h1><p id="recs"></p></div></div><div class="w"><section><h2>Coming up</h2><div id="soon"></div><p class="s" style="padding-top:12px">Win estimates as of December 31.</p></section><section><h2>Results</h2><div id="games"></div></section></div></div>
 <div id="stats" hidden><div class="top"><div class="w"><h1>Season stats</h1><p id="thru"></p></div></div>
  <div class="w"><section><h2>Team</h2><div class="k" id="team"></div></section><section><h2>Offense leaders</h2><div id="off"></div></section><section><h2>Defense and kicking</h2><div id="def"></div></section></div></div>
-<div id="injuries" hidden><div class="top"><div class="w"><h1>Who's out</h1><p id="iw"></p></div></div>
- <div class="w"><section><h2 id="oh"></h2><div id="io"></div></section><section id="ms"><h2 id="mh"></h2><div id="im"></div></section><section id="ts"><h2 id="th"></h2><div id="it"></div></section><section><h2>Out long term</h2><div id="il"></div></section></div></div>
+<div id="injuries" hidden><div class="top"><div class="w"><h1>Injury report</h1><p id="iw"></p></div></div>
+ <div class="w"><section><h2 id="oh"></h2><div id="io"></div></section><section id="ms"><h2 id="mh"></h2><div id="im"></div></section><section id="ts"><h2 id="th"></h2><div id="it"></div></section><section id="tqs"><h2>Patriots questionable</h2><div id="itq"></div></section><section><h2>Other Broncos on injured reserve</h2><div id="il"></div></section></div></div>
 </main>
 <footer><div class="w s"><p id="upd"></p><p>Sources: <span id="src"></span>. Game times are in your phone's time zone. An unofficial fan app, made just for Nick.</p></div></footer>
 <nav aria-label="Pages"><a href="#today">Today</a><a href="#schedule">Schedule</a><a href="#stats">Stats</a><a href="#injuries">Injuries</a></nav>
 <script type="application/json" id="data">
-{"updated": "2026-12-31T10:46:00Z", "through": "Through Week 16", "games": [{"w": 1, "d": "2026-09-14", "o": "Chiefs", "h": 0, "s": [10, 31]},
+{"updated": "2027-01-02T17:15:00Z", "through": "Through Week 16", "games": [{"w": 1, "d": "2026-09-14", "o": "Chiefs", "h": 0, "s": [10, 31]},
 {"w": 2, "d": "2026-09-20", "o": "Jaguars", "h": 1, "s": [20, 13]},
 {"w": 3, "d": "2026-09-27", "o": "Rams", "h": 1, "s": [30, 26]},
 {"w": 4, "d": "2026-10-04", "o": "49ers", "h": 0, "s": [14, 24]},
@@ -91,24 +91,40 @@ nav{padding-bottom:calc(6px + env(safe-area-inset-bottom,0px))}body{padding-bott
 {"w": 15, "d": "2026-12-20", "o": "Raiders", "h": 0, "s": [31, 30]},
 {"w": 16, "d": "2026-12-25", "o": "Bills", "h": 1, "s": [20, 24]},
 {"w": 17, "d": "2027-01-03", "t": "2027-01-04T01:20:00Z", "tv": "NBC", "o": "Patriots", "h": 0, "p": 56.3, "line": {"us": -160, "them": 135, "note": "Broncos favored by 2.5"}},
-{"w": 18, "d": "2027-01-10", "o": "Chargers", "h": 1, "p": 85.0}],
+{"w": 18, "o": "Chargers", "h": 1, "p": 85.0}],
 "playoffs": [["Make the playoffs", 100, "They're in!"], ["Win the AFC West", 87, "87%"], ["Reach the Super Bowl", 12, "12%"], ["Win the Super Bowl", 6, "6%"]],
-"playoffsNote": "A to Z Sports model, updated December 30", "west": [["Broncos", "11-4"], ["Chiefs", "10-5"], ["Raiders", "6-9"], ["Chargers", "3-12"]],
+"playoffsNote": "A to Z Sports projections, December 30.", "west": [["Broncos", "11-4"], ["Chiefs", "10-5"], ["Raiders", "6-9"], ["Chargers", "3-12"]],
 "team": [["23.8", "Points scored a game", "12th in the NFL"], ["21.5", "Points allowed a game", "11th in the NFL"], ["4,579", "Yards gained", "26th in the NFL"], ["46", "Sacks", "Only 19 allowed"]],
 "offense": [["Bo Nix", "Passing", "3,333", "yards", "20 touchdowns, 10 interceptions"], ["Jonah Coleman", "Rushing", "535", "yards", "9 touchdowns, 3.9 a carry"], ["Pat Bryant", "Receiving", "672", "yards", "49 catches, 7 touchdowns"], ["Jaylen Waddle", "Receiving", "615", "yards", "55 catches, 3 touchdowns"]],
 "defense": [["Nik Bonitto", "Pass rush", "8", "sacks", "2 forced fumbles"], ["Zach Allen", "Pass rush", "7.5", "sacks", "2 forced fumbles"], ["Alex Singleton", "Tackling", "155", "tackles", "4 sacks and a safety"], ["Talanoa Hufanga", "Coverage", "2", "interceptions", "1 returned for a touchdown"], ["Wil Lutz", "Kicking", "28/32", "field goals", "4 of 6 from 50+ yards"]],
-"injuries": {"game": "Patriots", "asOf": "Week 17, Sunday, January 3", "out": [],
-"maybe": [["Alex Singleton", "Linebacker", "Ankle, did not practice"], ["Jonathon Cooper", "Linebacker", "Ankle, practiced a little"], ["Mike McGlinchey", "Offensive line", "Ankle, practiced fully"]],
-"maybeNote": "From Wednesday's practice, December 30.", "them": [["Drake Maye", "Quarterback", "Leg injury (fibula)"], ["TreVeyon Henderson", "Running back", "Sick"], ["Christian Elliss", "Linebacker", "Concussion"], ["Darius Muasau", "Linebacker", "Shoulder injury"], ["Namdi Obiazor", "Linebacker", "Ankle injury"]],
-"long": [["Frank Crum", "Offensive line", "Knee, back at practice"], ["Jonah Elliss", "Linebacker", "Ankle injury"], ["Levelle Bailey", "Linebacker", ""], ["Sai'vion Jones", "Defensive line", "Hamstring, back at practice"], ["Matt Henningsen", "Defensive line", ""], ["Michael Deiter", "Center", ""], ["Caleb Lohner", "Tight end", "Foot injury"], ["Nick Gargiulo", "Offensive line", "Knee, back at practice"]],
-"outEmpty": "Not announced yet. The list comes out shortly before kickoff.", "maybeTitle": "Broncos injury report", "themTitle": "Patriots who missed practice"}, "sources": [["Broncos stats", "https://www.denverbroncos.com/team/stats/2026/REG"], ["Pro Football Reference", "https://www.pro-football-reference.com/teams/den/2026.htm"], ["CBS Sports", "https://www.cbssports.com/nfl/teams/DEN/denver-broncos/schedule/"], ["Broncos roster", "https://www.denverbroncos.com/team/players-roster/"], ["Pro Football Network", "https://www.profootballnetwork.com/broncos-playoff-scenarios-denver-eliminated-from-race-for-afcs-no-1-seed/"], ["A to Z Sports", "https://atozsports.com/nfl-playoff-predictor/teams/broncos/"], ["Covers", "https://www.covers.com/nfl/broncos-vs-patriots-prediction-picks-odds-early-leans-week-17-2027"], ["Patriots injury report", "https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos"]]}
+"injuries": {"game": "Patriots",
+"asOf": "Week 17 at New England · Friday, January 1",
+"out": [["Alex Singleton", "Linebacker", "Ankle"], ["Frank Crum", "Tackle", "Knee"], ["Nick Gargiulo", "Guard", "Knee"]],
+"maybeTitle": "Broncos questionable",
+"maybe": [["Jonathon Cooper", "Linebacker", "Ankle"], ["Sai'vion Jones", "Defensive end", "Hamstring"]],
+"maybeNote": "Cooper was limited in practice all week. Jones practiced fully but needs to come off injured reserve to play.",
+"themTitle": "Patriots ruled out",
+"them": [["Drake Maye", "Quarterback", "Fibula"], ["TreVeyon Henderson", "Running back", "Illness"], ["Eric Gregory", "Defensive tackle", "Ankle"], ["Darius Muasau", "Linebacker", "Shoulder"]],
+"themMaybe": [["Tommy DeVito", "Quarterback", "Chest"], ["Rhamondre Stevenson", "Running back", "Knee"], ["Cory Durden", "Defensive tackle", "Illness"], ["Christian Elliss", "Linebacker", "Concussion"], ["Erick Hunter", "Linebacker", "Shoulder"], ["Namdi Obiazor", "Linebacker", "Ankle"], ["Charles Woods", "Cornerback", "Ankle"]],
+"long": [["Jonah Elliss", "Linebacker", "Ankle"], ["Levelle Bailey", "Linebacker", ""], ["Matt Henningsen", "Defensive end", ""], ["Michael Deiter", "Center", ""], ["Caleb Lohner", "Tight end", "Foot"]]},
+"sources": [["Broncos stats", "https://www.denverbroncos.com/team/stats/2026/REG"],
+["Pro Football Reference", "https://www.pro-football-reference.com/teams/den/2026.htm"],
+["CBS Sports", "https://www.cbssports.com/nfl/teams/DEN/denver-broncos/schedule/"],
+["Broncos roster", "https://www.denverbroncos.com/team/players-roster/"],
+["Pro Football Network", "https://www.profootballnetwork.com/broncos-playoff-scenarios-denver-eliminated-from-race-for-afcs-no-1-seed/"],
+["A to Z Sports", "https://atozsports.com/nfl-playoff-predictor/teams/broncos/"],
+["Covers", "https://www.covers.com/nfl/broncos-vs-patriots-prediction-picks-odds-early-leans-week-17-2027"],
+["Broncos injury report", "https://www.denverbroncos.com/news/injuryreport/injury-report-olb-jonathon-cooper-among-players-questionable-for-week-17-vs-patriots-3-broncos-ruled-out"],
+["Patriots injury report", "https://www.patriots.com/news/week-17-injury-report-patriots-vs-broncos"],
+["Broncos schedule", "https://www.denverbroncos.com/schedule/"],
+["AFC West scenarios", "https://www.denverbroncos.com/news/denver-broncos-week-17-afc-west-clinching-scenarios"]]}
 </script>
 <script>{
 const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i);
 const H=3600e3,day=d=>{const[y,m,n]=d.split('-');return new Date(y,m-1,n)};
 const f=(d,o)=>d.toLocaleString([],o),dt=d=>f(d,{weekday:'short',month:'short',day:'numeric'}),tm=d=>f(d,{hour:'numeric',minute:'2-digit'});
 const next=D.games.find(g=>!g.bye&&!g.s),done=D.games.filter(g=>g.s);
-const at=g=>g.t?new Date(g.t):null,when=g=>g.t?`${dt(at(g))}, ${tm(at(g))}`:`${dt(day(g.d))}, time to be announced`;
+const at=g=>g.t?new Date(g.t):null,when=g=>g.t?`${dt(at(g))}, ${tm(at(g))}`:g.d?`${dt(day(g.d))}, time to be announced`:'Date and time to be announced';
 const imp=n=>n<0?-n/(100-n):100/(n+100);
 const tick=()=>{const n=new Date();
  $('hi').textContent=n<new Date(2027,0,1)?'Merry Christmas, Nick':'Hey Nick, next up';
@@ -118,7 +134,7 @@ const tick=()=>{const n=new Date();
  const m=Math.floor(l/6e4);c.innerHTML=[[Math.floor(m/1440),'days'],[Math.floor(m/60)%24,'hours'],[m%60,'minutes']].map(([v,u])=>`<div><b>${v}</b><span>${v==1?u.slice(0,-1):u}</span></div>`).join('')};
 if(next){$('vs').textContent=(next.h?'Broncos vs. ':'Broncos at ')+next.o;$('when').textContent=when(next)+(next.tv?' on '+next.tv:'');
  const L=next.line,a=L&&imp(L.us),b=L&&imp(L.them),p=Math.round(L?100*a/(a+b):next.p),sg=n=>(n>0?'+':'')+n;
- $('odds').innerHTML=p?`<div class="odds"><div><div class="big">${p}%</div>Broncos</div><div><div class="big">${100-p}%</div>${next.o}</div></div><div class="split"><i style="width:${p}%"></i></div><p class="s">${L?`Worked out from betting odds: Broncos ${sg(L.us)}, ${next.o} ${sg(L.them)}. ${L.note}.${next.p?` Pro Football Network's computer model gives Denver ${next.p}%.`:''}`:"From Pro Football Network's computer model."}</p>`:'<p>Odds for this game are not out yet.</p>';
+ $('odds').innerHTML=p?`<div class="odds"><div><div class="big">${p}%</div>Broncos</div><div><div class="big">${100-p}%</div>${next.o}</div></div><div class="split"><i style="width:${p}%"></i></div><p class="s">${L?`Based on December 31 odds: Broncos ${sg(L.us)}, ${next.o} ${sg(L.them)}. ${L.note}.${next.p?` Pro Football Network's computer model gives Denver ${next.p}%.`:''}`:"From Pro Football Network's computer model."}</p>`:'<p>Odds for this game are not out yet.</p>';
 }else{$('vs').textContent='Broncos';$('odds').innerHTML='<p>No game on the schedule right now.</p>'}
 tick();setInterval(tick,15e3);
 $('po').innerHTML=D.playoffs.map(([n,v,t])=>`<div class="meter"><div class="row"><span>${n}</span><b>${t}</b></div><span class="bar"><i style="width:${v}%"></i></span></div>`).join('')+`<p class="s">${D.playoffsNote}</p>`;
@@ -139,8 +155,8 @@ $('off').innerHTML=pl(D.offense);$('def').innerHTML=pl(D.defense);
 $('upd').textContent='Last updated '+f(new Date(D.updated),{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+'. Scores are not live.';
 $('src').innerHTML=D.sources.map(([n,u])=>`<a href="${u}">${n}</a>`).join(', ');
 const J=D.injuries,ls=a=>a.map(([n,q,x])=>`<div class="row"><span><b>${n}</b><br><span class="s">${q}</span></span><span class="why">${x}</span></div>`).join('')||'<p>Nobody right now.</p>';
-$('iw').textContent=J.asOf;$('oh').textContent='Broncos not playing vs. '+J.game;$('th').textContent=J.themTitle||J.game+' not playing';
-$('mh').textContent=J.maybeTitle||'Hurt or sick, but able to play';$('io').innerHTML=J.out.length?ls(J.out)+'<p class="s">If no reason is shown, we could not find one.</p>':`<p>${J.outEmpty||'Nobody right now.'}</p>`;$('im').innerHTML=ls(J.maybe)+(J.maybe.length?`<p class="s">${J.maybeNote}</p>`:'');$('it').innerHTML=ls(J.them);$('il').innerHTML=ls(J.long);
+$('iw').textContent=J.asOf;$('oh').textContent='Broncos ruled out';$('th').textContent=J.themTitle||J.game+' not playing';
+$('mh').textContent=J.maybeTitle||'Hurt or sick, but able to play';$('io').innerHTML=J.out.length?ls(J.out):`<p>${J.outEmpty||'Nobody right now.'}</p>`;$('im').innerHTML=ls(J.maybe)+(J.maybe.length?`<p class="s">${J.maybeNote}</p>`:'');$('it').innerHTML=ls(J.them);$('itq').innerHTML=ls(J.themMaybe||[]);$('tqs').hidden=!J.themMaybe?.length;$('il').innerHTML=ls(J.long);
 $('ms').hidden=!J.maybe.length;$('ts').hidden=!J.them.length;
 const V=['today','schedule','stats','injuries'],go=()=>{const h=V.includes(location.hash.slice(1))?location.hash.slice(1):'today';V.forEach(v=>$(v).hidden=v!=h);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));scrollTo(0,0)};
 addEventListener('hashchange',go);go();
